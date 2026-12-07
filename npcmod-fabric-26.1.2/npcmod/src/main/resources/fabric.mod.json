@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "npcmod",
+  "version": "${version}",
+  "name": "NPC Mod",
+  "description": "Adds /npc: a damageable, equippable NPC.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.npcmod.NpcMod"],
+    "client": ["com.example.npcmod.NpcModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
